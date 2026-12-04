@@ -18,6 +18,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 
@@ -29,7 +30,7 @@ jobs:
   deploy:
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
 
@@ -52,5 +53,25 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
+
+      - name: Wait for Pages artifact availability
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for attempt in {1..12}; do
+            if count=$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}/artifacts?name=github-pages" --jq '[.artifacts[] | select(.name == "github-pages" and .expired == false)] | length'); then
+              if [ "$count" -eq 1 ]; then
+                echo "Pages artifact is ready."
+                exit 0
+              elif [ "$count" -gt 1 ]; then
+                echo "::error::Multiple github-pages artifacts found."
+                exit 1
+              fi
+            fi
+            echo "Artifact not visible yet (attempt $attempt/12)."
+            if [ "$attempt" -lt 12 ]; then sleep 5; fi
+          done
+          echo "::error::Pages artifact did not become available after 12 attempts."
+          exit 1
 
       - uses: actions/deploy-pages@v4
