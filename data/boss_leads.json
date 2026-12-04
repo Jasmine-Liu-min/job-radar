@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-04",
+  "note": "仅公开招聘信息；不代表实时在招或雇主口碑已验证；不存储个人投递记录。",
+  "leads": [
+    {
+      "id": "coros-experience-2027",
+      "company": "COROS 高驰",
+      "sector": "运动科技",
+      "role": "产品经理（综合体验方向）",
+      "city": "深圳 / 东莞",
+      "salary": "未披露",
+      "eligibility": "明确27届",
+      "status": "官网有申请入口，HC待确认",
+      "source": "官网",
+      "url": "https://coros.com/cn/careers/d/6a9e556010ed6a913f43beca",
+      "publish_date": null,
+      "deadline": null,
+      "reason": "App与设备体验、用户反馈闭环，统计学优先",
+      "reputation": "待核实",
+      "evidence": [
+        "https://coros.com/cn/careers/d/6a9e556010ed6a913f43beca",
+        "https://m.zhipin.com/companys/44ccd853cbbe93771Xd53dq0FlI~.html"
+      ],
+      "action": "通过官网投递，确认剩余名额",
+      "first_seen": "2026-12-04",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "usmile-innovation-2027",
+      "company": "usmile 笑容加",
+      "sector": "智能个护",
+      "role": "产品经理（创新产品方向）",
+      "city": "深圳",
+      "salary": "14–28K·13薪（旧BOSS索引）",
+      "eligibility": "明确27届",
+      "status": "旧岗位索引；12月4日公司校招末班车公告，具体岗位待确认",
+      "source": "BOSS",
+      "url": "https://www.zhipin.com/zhaopin/9771d678334541901H1_2964Ew~~/",
+      "publish_date": null,
+      "deadline": null,
+      "reason": "用户研究、竞品与产品定义；设计及消费电子相关专业优先",
+      "reputation": "待核实",
+      "evidence": [
+        "https://career.cuhk.edu.cn/en/job/view/id/470286",
+        "https://xiaozhaobao.com.cn/job/36791424"
+      ],
+      "action": "核实该岗位是否在末班车招聘范围",
+      "first_seen": "2026-12-04",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "usmile-data-a118609",
+      "company": "usmile 笑容加",
+      "sector": "智能个护",
+      "role": "2027届业务数据分析师(A118609)",
+      "city": "广州",
+      "salary": "13–20K·13薪",
+      "eligibility": "明确27届",
+      "status": "BOSS公开列表存在，详情安全验证",
+      "source": "BOSS",
+      "url": "https://www.zhipin.com/job_detail/f0819b4227b1eff80nN929-6GFdU.html",
+      "publish_date": null,
+      "deadline": null,
+      "reason": "经营问题拆解、指标体系、分析决策，匹配度高",
+      "reputation": "待核实",
+      "evidence": [
+        "https://www.zhipin.com/zhaopin/29896a28c3856d521HZ93t-1EA~~/",
+        "https://career.cuhk.edu.cn/en/job/view/id/470286"
+      ],
+      "action": "进入BOSS确认是否可投",
+      "first_seen": "2026-12-04",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "lingxing-pm-2627",
+      "company": "领星",
+      "sector": "跨境电商SaaS",
+      "role": "产品经理（26届&27届）",
+      "city": "深圳",
+      "salary": "15–25K·14薪",
+      "eligibility": "明确27届",
+      "status": "BOSS公开列表存在，详情安全验证",
+      "source": "BOSS",
+      "url": "https://www.zhipin.com/job_detail/b890ee9230609d670nN-29u-EFpR.html",
+      "publish_date": null,
+      "deadline": null,
+      "reason": "自有ERP软件与AI产品实践",
+      "reputation": "待核实；第三方劳动争议摘要涉及轮休争议，不能外推当前部门",
+      "evidence": [
+        "https://www.zhipin.com/zhaopin/7b8e6650e96fddc71HF_3du5EA~~/",
+        "https://www.lingxing.com/join",
+        "https://firmscanner.com/company/shenshilingxingwangkejiyougongsi/"
+      ],
+      "action": "确认产品团队工作强度及职责",
+      "first_seen": "2026-12-04",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "meditrust-ai-j11583",
+      "company": "镁信健康",
+      "sector": "医疗支付与保险科技",
+      "role": "2027届AI产品经理(J11583)",
+      "city": "上海",
+      "salary": "10–15K",
+      "eligibility": "明确27届",
+      "status": "BOSS公开列表与其他招聘页交叉支持；详情安全验证",
+      "source": "BOSS",
+      "url": "https://www.zhipin.com/job_detail/dbe5a95731021b860nJ93di1FFVX.html",
+      "publish_date": null,
+      "deadline": null,
+      "reason": "AI智能体需求分析、健康险场景与能力边界",
+      "reputation": "待核实",
+      "evidence": [
+        "https://www.zhipin.com/zhaopin/2c781dbe237d76690ndz2925FA~~/",
+        "https://www.shrszp.net/job/detail-88209.html"
+      ],
+      "action": "确认定薪、团队和HC",
+      "first_seen": "2026-12-04",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "shokz-2027-product-track",
+      "company": "韶音科技",
+      "sector": "运动音频",
+      "role": "27届产品方向（AI产品、APP产品、IT产品管培等）",
+      "city": "深圳为主，逐岗核实",
+      "salary": "未披露",
+      "eligibility": "27届招聘项目",
+      "status": "历史校招公告及官方入口；各岗余量待确认",
+      "source": "校招官网/高校",
+      "url": "https://campus.shokz.com.cn/",
+      "publish_date": null,
+      "deadline": null,
+      "reason": "运动硬件与APP、数字化产品",
+      "reputation": "待核实",
+      "evidence": [
+        "https://career.nankai.edu.cn/correcruit/content/id/117475.html",
+        "https://xiaozhaobao.com.cn/campus/shao-yin-ke-ji"
+      ],
+      "action": "官网检索相应岗位，逐岗确认专业和开放状态",
+      "first_seen": "2026-12-04",
+      "last_checked": "2026-12-04"
+    },
+    {
+      "id": "govee-overseas-pmm",
+      "company": "智岩科技",
+      "sector": "智能家居",
+      "role": "海外产品营销",
+      "city": "深圳",
+      "salary": "9–13K",
+      "eligibility": "在校/应届，27届待确认",
+      "status": "BOSS公开列表存在",
+      "source": "BOSS",
+      "url": "https://www.zhipin.com/zhaopin/2afd563b8d931c5e1H1_2967Eg~~/",
+      "publish_date": null,
+      "deadline": null,
+      "reason": "海外用户洞察、用户画像、竞品分析，偏GTM",
+      "reputation": "待核实",
+      "evidence": [
+        "https://www.zhipin.com/zhaopin/2afd563b8d931c5e1H1_2967Eg~~/"
+      ],
+      "action": "询问27届资格、薪资和产品定义参与程度",
+      "first_seen": "2026-12-04",
+      "last_checked": "2026-12-04"
+    }
+  ]
+}
