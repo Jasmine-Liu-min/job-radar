@@ -2240,8 +2240,15 @@
       "company": "地平线",
       "title": "感知领域SE",
       "source_id": "cn-horizon"
+    },
+    "c270a0e9211209de": {
+      "pushed_at": "2026-12-08T08:09:33.714647+00:00",
+      "first_seen": "2026-12-08T08:00:49.999181+00:00",
+      "company": "网易",
+      "title": "创意视觉设计实习生（Little工作室）",
+      "source_id": "cn-netease"
     }
   },
-  "last_marked_at": "2026-12-04T11:35:34.636125+00:00",
-  "last_marked_count": 2
+  "last_marked_at": "2026-12-08T08:09:33.714647+00:00",
+  "last_marked_count": 1
 }
