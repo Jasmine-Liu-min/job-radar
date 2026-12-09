@@ -2247,8 +2247,15 @@
       "company": "网易",
       "title": "创意视觉设计实习生（Little工作室）",
       "source_id": "cn-netease"
+    },
+    "af99d952576b2bbc": {
+      "pushed_at": "2026-12-09T07:37:37.247061+00:00",
+      "first_seen": "2026-12-09T07:27:59.742552+00:00",
+      "company": "地平线",
+      "title": "【地瓜机器人】AI Infra交付解决方案架构师",
+      "source_id": "cn-horizon"
     }
   },
-  "last_marked_at": "2026-12-08T08:09:33.714647+00:00",
+  "last_marked_at": "2026-12-09T07:37:37.247061+00:00",
   "last_marked_count": 1
 }
