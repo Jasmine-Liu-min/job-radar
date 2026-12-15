@@ -2275,8 +2275,22 @@
       "company": "网易",
       "title": "招聘实习生（元气）",
       "source_id": "cn-netease"
+    },
+    "dbad9fd6bdbf981f": {
+      "pushed_at": "2026-12-15T16:38:17.879904+00:00",
+      "first_seen": "2026-12-15T16:24:41.103097+00:00",
+      "company": "地平线",
+      "title": "感知动态occ算法专家",
+      "source_id": "cn-horizon"
+    },
+    "4906f6c9c1ebee27": {
+      "pushed_at": "2026-12-15T16:38:17.879904+00:00",
+      "first_seen": "2026-12-15T16:24:41.103097+00:00",
+      "company": "地平线",
+      "title": "主动安全算法专家（工程师）",
+      "source_id": "cn-horizon"
     }
   },
-  "last_marked_at": "2026-12-11T12:03:39.056356+00:00",
-  "last_marked_count": 1
+  "last_marked_at": "2026-12-15T16:38:17.879904+00:00",
+  "last_marked_count": 2
 }
