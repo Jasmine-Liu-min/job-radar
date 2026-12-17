@@ -2310,8 +2310,15 @@
       "company": "地平线",
       "title": "控制算法工程师",
       "source_id": "cn-horizon"
+    },
+    "773750056b25fd8d": {
+      "pushed_at": "2026-12-17T03:08:31.126780+00:00",
+      "first_seen": "2026-12-17T03:01:18.511233+00:00",
+      "company": "美团",
+      "title": "闪购-Agent产品实习生",
+      "source_id": "cn-meituan-campus"
     }
   },
-  "last_marked_at": "2026-12-16T10:12:39.787214+00:00",
-  "last_marked_count": 3
+  "last_marked_at": "2026-12-17T03:08:31.126780+00:00",
+  "last_marked_count": 1
 }
