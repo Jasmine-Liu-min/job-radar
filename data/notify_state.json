@@ -2317,8 +2317,15 @@
       "company": "美团",
       "title": "闪购-Agent产品实习生",
       "source_id": "cn-meituan-campus"
+    },
+    "2941484a6616f7af": {
+      "pushed_at": "2026-12-18T02:04:05.081277+00:00",
+      "first_seen": "2026-12-18T01:56:41.435956+00:00",
+      "company": "中机国际工程设计研究院有限责任公司",
+      "title": "工程项目管理（长沙）",
+      "source_id": "gov-mohrss"
     }
   },
-  "last_marked_at": "2026-12-17T03:08:31.126780+00:00",
+  "last_marked_at": "2026-12-18T02:04:05.081277+00:00",
   "last_marked_count": 1
 }

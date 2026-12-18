@@ -1,25 +1,23 @@
-# Job Radar｜2026-12-17 新增机会
+# Job Radar｜2026-12-18 新增机会
 
-未推新增 256 条，其中 27届 5 条。
-重点候选 1 条；非互联网产品/数据 0 条；7天内截止 0 条。
-已自动过滤历史推送 7 条。
+未推新增 311 条，其中 27届 2 条。
+重点候选 0 条；非互联网产品/数据 0 条；7天内截止 1 条。
+已自动过滤历史推送 2 条。
 
 信息台：https://jasmine-liu-min.github.io/job-radar/
 
 线索池：牛客待审核 138 条；信源需关注 13 个。
 
 ## 新增优先看
-- 美团｜闪购-Agent产品实习生
-  产品/策略｜匹配 207｜缺截止
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4988448428
+- 暂无
 
 ## 新增非互联网产品/数据
 - 暂无
 
 ## 新增7天内截止
-- 暂无
+- 中机国际工程设计研究院有限责任公司｜工程项目管理（长沙）
+  产品/策略｜匹配 74｜2026-12-23，剩 5 天
+  http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=36562925
 
 ## 新增待补截止
-- 美团｜闪购-Agent产品实习生
-  产品/策略｜匹配 207｜缺截止
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4988448428
+- 暂无
