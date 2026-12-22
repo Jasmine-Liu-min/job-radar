@@ -2324,8 +2324,15 @@
       "company": "中机国际工程设计研究院有限责任公司",
       "title": "工程项目管理（长沙）",
       "source_id": "gov-mohrss"
+    },
+    "e757ba48857c0b44": {
+      "pushed_at": "2026-12-22T03:50:03.093548+00:00",
+      "first_seen": "2026-12-22T03:41:24.585847+00:00",
+      "company": "网易",
+      "title": "互动影游测试实习生",
+      "source_id": "cn-netease"
     }
   },
-  "last_marked_at": "2026-12-18T02:04:05.081277+00:00",
+  "last_marked_at": "2026-12-22T03:50:03.093548+00:00",
   "last_marked_count": 1
 }
