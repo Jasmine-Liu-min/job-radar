@@ -2331,8 +2331,15 @@
       "company": "网易",
       "title": "互动影游测试实习生",
       "source_id": "cn-netease"
+    },
+    "57c24d717279be85": {
+      "pushed_at": "2026-12-25T03:00:52.112009+00:00",
+      "first_seen": "2026-12-25T02:53:53.483497+00:00",
+      "company": "网易",
+      "title": "增长产品实习生",
+      "source_id": "cn-netease"
     }
   },
-  "last_marked_at": "2026-12-22T03:50:03.093548+00:00",
+  "last_marked_at": "2026-12-25T03:00:52.112009+00:00",
   "last_marked_count": 1
 }
