@@ -2359,8 +2359,22 @@
       "company": "中数联物流科技（上海）有限公司",
       "title": "科创运维中心-大模型开发工程师",
       "source_id": "cn-iguopin"
+    },
+    "f24c34de103b153f": {
+      "pushed_at": "2026-12-30T08:45:16.491822+00:00",
+      "first_seen": "2026-12-30T08:39:30.616316+00:00",
+      "company": "牛客网·实习",
+      "title": "【27届正式批岗位】数据分析师",
+      "source_id": "nk-intern"
+    },
+    "8ef660b8c0b27f4b": {
+      "pushed_at": "2026-12-30T08:45:16.491822+00:00",
+      "first_seen": "2026-12-30T03:15:17.366809+00:00",
+      "company": "蚂蚁科技集团股份有限公司",
+      "title": "蚂蚁集团-算法工程师-应用算法",
+      "source_id": "cn-iguopin"
     }
   },
-  "last_marked_at": "2026-12-30T03:21:01.716239+00:00",
-  "last_marked_count": 3
+  "last_marked_at": "2026-12-30T08:45:16.491822+00:00",
+  "last_marked_count": 2
 }
